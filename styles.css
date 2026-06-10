@@ -1,0 +1,277 @@
+/* =========================================
+   GARUDA HOTEL — Estilos Externos CSS
+   ========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #f9f6f1;
+  color: #2c2c2c;
+  line-height: 1.7;
+}
+
+/* ---- CABECERA ---- */
+header {
+  background-color: #1a1a1a;
+  color: #0a5;
+  padding: 20px 50px;
+}
+
+/* Título y nav en la misma fila */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.header-titulo {
+  text-align: left;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-align: left;
+  color: #d4b483;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 0.9rem;
+  text-align: left;
+  color: #ccc;
+  margin-top: 4px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #00aa55;
+  text-decoration: none;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+}
+
+nav ul li a:hover {
+  opacity: 0.7;
+}
+
+/* ---- LAYOUT PRINCIPAL ---- */
+.contenido-principal {
+  display: flex;
+  gap: 30px;
+  padding: 40px 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+/* ---- SECCIÓN TARJETAS ---- */
+.tarjetas-seccion {
+  flex: 1;
+}
+
+.tarjetas-seccion h2 {
+  font-size: 1.5rem;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.tarjetas-seccion > p {
+  font-size: 0.92rem;
+  color: #555;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.tarjetas-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: #fff;
+  border: 1px solid #e0d8cc;
+  border-radius: 4px;
+  overflow: hidden;
+  flex: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tarjeta-body h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.tarjeta-body p {
+  font-size: 0.88rem;
+  color: #666;
+  margin-bottom: 14px;
+  flex: 1;
+}
+
+.btn-reservar {
+  background-color: #00aa55;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  font-family: 'Arial', sans-serif;
+  cursor: pointer;
+  border-radius: 3px;
+  display: inline-block;
+  width: fit-content;
+  text-align: left;
+  transition: background-color 0.2s;
+}
+
+.btn-reservar:hover {
+  background-color: #008844;
+}
+
+/* ---- ASIDE ---- */
+aside {
+  width: 260px;
+  flex-shrink: 0;
+  background-color: #fff;
+  border: 1px solid #e0d8cc;
+  border-radius: 4px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+aside h3 {
+  font-size: 1.1rem;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+aside p {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ---- SECCIÓN MULTIMEDIA ---- */
+.multimedia-seccion {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 40px 50px;
+}
+
+.multimedia-seccion h2 {
+  font-size: 1.5rem;
+  text-align: left;
+  color: #fff;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.multimedia-grid {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.multimedia-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.multimedia-item h3 {
+  font-size: 1rem;
+  color: #d4b483;
+  margin-bottom: 6px;
+  text-align: left;
+  font-weight: bold;
+  font-family: 'Arial', sans-serif;
+}
+
+.multimedia-subtitulo {
+  font-size: 0.88rem;
+  color: #aaa;
+  margin-bottom: 14px;
+  text-align: left;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.multimedia-item audio {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.multimedia-item iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: none;
+  border-radius: 4px;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background-color: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 24px 50px;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.88rem;
+}
+
+footer p {
+  margin-bottom: 8px;
+}
+
+footer a {
+  color: #00aa55;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+footer a:hover {
+  opacity: 0.7;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 768px) {
+  header { padding: 16px 20px; }
+  .header-top { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .contenido-principal { flex-direction: column; padding: 24px 20px; }
+  aside { width: 100%; }
+  .tarjetas-grid { flex-direction: column; }
+  .multimedia-seccion { padding: 24px 20px; }
+  .multimedia-grid { flex-direction: column; }
+}

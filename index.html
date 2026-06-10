@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garuda Hotel — Pimentel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== CABECERA ========== -->
+  <header>
+    <div class="header-top">
+      <div class="header-titulo">
+        <h1>Garuda Hotel - Pimentel</h1>
+        <p>Un grato lugar para disfrutar</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#habitaciones">Productos</a></li>
+          <li><a href="#informacion">Acerca de</a></li>
+          <li><a href="#multimedia">Multimedia</a></li>
+          <li><a href="#footer">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL: TARJETAS + ASIDE ========== -->
+  <div class="contenido-principal">
+
+    <!-- Sección Tarjetas -->
+    <section class="tarjetas-seccion" id="habitaciones">
+      <h2>Servicios Prestados</h2>
+      <p>
+        Disfruta nuestros servicios especiales, pensados para recordar tus momentos.
+      </p>
+
+      <div class="tarjetas-grid">
+
+        <!-- Tarjeta 1 -->
+        <article class="tarjeta">
+          <img src="imagen_1.jpg" alt="Habitación Simple Garuda Hotel" />
+          <div class="tarjeta-body">
+            <h3>Reserva especial</h3>
+            <p>
+              Amplia habitación con vista a piscina.
+            </p>
+            <button class="btn-reservar">Agregar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="tarjeta">
+          <img src="images.jpg" alt="Habitación Doble Garuda Hotel" />
+          <div class="tarjeta-body">
+            <h3>Reserva viajera</h3>
+            <p>
+              Habitación doble con todos los servicios incluidos.
+            </p>
+            <button class="btn-reservar">Agregar</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== ASIDE ========== -->
+    <aside id="informacion">
+      <h3>Acerca de Garuda Hotel</h3>
+      <p>
+        Garuda Hostal con más de 50 años dando el servicio de alojamiento de calidad
+        para lograr tus momentos inolvidables y recuerdos.
+      </p>
+    </aside>
+
+  </div>
+
+  <!-- ========== MULTIMEDIA ========== -->
+  <section class="multimedia-seccion" id="multimedia">
+    <h2>Audio y Video</h2>
+
+    <div class="multimedia-grid">
+
+      <!-- Audio -->
+      <div class="multimedia-item">
+        <h3>Promoción de temporada</h3>
+        <p class="multimedia-subtitulo">Escucha nuestro mensaje y conoce la promo del mes</p>
+        <audio controls>
+          <source src="Sonido_de_playa.mp3" type="audio/mpeg" />
+          Tu navegador no soporta el elemento de audio.
+        </audio>
+      </div>
+
+      <!-- Video de YouTube -->
+      <div class="multimedia-item">
+        <h3>Conoce nuestro proceso</h3>
+        <iframe
+          src="https://www.youtube.com/embed/JPl0BoOmh3U"
+          title="Garuda Hotel Video"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <p>&copy;2026. Garuda Hotel — Todos los derechos reservados.</p>
+    <p>
+      <a href="#habitaciones">Volver al inicio</a>
+    </p>
+    <p><a href="https://www.facebook.com/GarudaHostal/" target="_blank">Visítanos en Facebook</a></p>
+  </footer>
+
+</body>
+</html>
